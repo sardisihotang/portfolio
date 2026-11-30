@@ -1,5 +1,5 @@
 import type { ProfileData } from './types';
-import portraitImg from '../assets/images/foto_profil.png';
+import portraitImg from '../assets/images/sardianto-sihotang.png';
 
 /**
  * Owner profile configuration.
