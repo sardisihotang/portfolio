@@ -33,8 +33,6 @@ export function Footer({ konamiActive, onToggleKonami }: FooterProps) {
                 : 'border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]'
             }`}
           >
-            <Terminal className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{konamiActive ? 'MODE GLITCH: AKTIF' : '↑↑↓↓←→←→BA'}</span>
           </button>
         </div>
       </div>

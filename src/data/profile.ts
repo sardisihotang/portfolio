@@ -10,7 +10,7 @@ import portraitImg from '../assets/images/sardianto-sihotang.png';
  * 2. Update the `import portraitImg from '../assets/images/...'` line above.
  *
  * HOW TO REPLACE YOUR CV / RESUME:
- * 1. Overwrite `public/cv.pdf` with your real resume PDF document.
+ * 1. Overwrite `public/CV_Sardianto_Sihotang.pdf` with your real resume PDF document.
  * 2. The Download CV button in the header and mobile menu will automatically download it.
  */
 export const profile: ProfileData = {
@@ -32,8 +32,8 @@ export const profile: ProfileData = {
   portraitAlt: 'Foto profil Sardianto Sihotang',
   bio: 'Lulusan S1 Sistem Informasi Universitas Gunadarma dengan IPK 3,84 dan sertifikasi BNSP Data Analyst. Memiliki pengalaman proyek dalam data cleaning, exploratory data analysis (EDA), serta pembuatan dashboard menggunakan Power BI, Looker Studio, Excel, dan Python. Mengembangkan website kasir berbasis Laravel dan MySQL yang digunakan di dua bengkel motor. Menerapkan market basket analysis menggunakan algoritma Apriori dan FP-Growth pada data transaksi bengkel untuk mengidentifikasi pola pembelian.',
   idCard: {
-    idNumber: '#0000-SS-9517',
-    statusText: 'Fresh Graduate · Terbuka untuk Peluang',
+    idNumber: '#12-SS-9517',
+    statusText: 'Professional',
     department: 'System Analyst & Web Engineering',
     indicatorLabel: ''
   },
