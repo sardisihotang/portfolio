@@ -213,25 +213,6 @@ export default function App() {
       >
         Skip to main content
       </a>
-
-      {/* Konami Overdrive Notification */}
-      {konamiActive && (
-        <div
-          role="status"
-          className="fixed right-4 bottom-16 z-50 flex items-center gap-3 border border-[var(--amber)] bg-[var(--surface)] px-4 py-2.5 font-mono text-xs text-[var(--amber)] shadow-lg lg:bottom-4"
-        >
-          <span>KONAMI OVERDRIVE ACTIVE</span>
-          <button
-            type="button"
-            aria-label="Disable Konami glitch mode"
-            onClick={() => setKonamiActive(false)}
-            className="text-[var(--text)] hover:text-[var(--accent)]"
-          >
-            <X className="h-4 w-4" aria-hidden="true" />
-          </button>
-        </div>
-      )}
-
       {/* Terminal 404 Unknown Hash Route Fallback */}
       {unknownHashNotice && (
         <div
